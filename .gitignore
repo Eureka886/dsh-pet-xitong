@@ -54,3 +54,7 @@ dsh-pet/data/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ── 睡觉尺寸修复的本地产物(fix_sleep_scale.py 可再生) ──
+step03_fixed/
+step04_fixed/
